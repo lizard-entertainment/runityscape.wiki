@@ -17,7 +17,7 @@ Higher priority spells go first. If there is a priority tie, whoever goes first 
 This is where you would put the description for the SpellBook.
 
 ## GetHitEffects()
-If you don't override IsHit, you spell will always hit, so this is where you would put your various spell effects.
+If you don't override IsHit, your spell will always hit, so this is where you would put your various spell effects.
 
 # BuffAdder
 BuffAdder is a special SpellBook that is used to make SpellBooks whose sole purpose is to add a buff to a target, and nothing else. Extending it allows one to make a buff infliction spell with just the constructor and a base call.
