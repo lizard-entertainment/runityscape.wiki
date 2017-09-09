@@ -24,3 +24,8 @@ Another effect would be adding a buff to a character. Use the AddBuff effect for
 Stats have two components, a mod and a max value. The max value controls the "true" value of the statistic, much like how a character has a maximum health. The mod value controls the current value of the statistic, which may be lower than the max value.
 
 # Equippable
+Equippable items go in the Equippable.cs file. You extend the EquippableItem class. Stats are added within the constructor block with Stats.Add(...).
+
+If one would like a piece of equipment to give the wearer a buff, they can override the CreateBuff() method, and return the buff they want to bestow upon the wearer.
+
+Note: Some buffs can be dispelled (meaning they'll disappear when you sleep), and some buffs will time out
