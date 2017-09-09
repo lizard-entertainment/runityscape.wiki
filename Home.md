@@ -1,4 +1,5 @@
-# Gameplay
+# Contribution guide
+## Gameplay
 * [[Item|Item]]
 * [[Spell|Spell]]
 * [[Buff|Buff]]
@@ -6,11 +7,11 @@
 * [[Encounter|Encounter]]
 * [[Stage|Stage]]
 * [[Area|Area]]
-# Story
+## Story
 * [[Page|Page]]
 * [[Act|Act]]
 * [[Cutscenes|Cutscenes]]
-# Pull request requirements
+## Pull request requirements
 1. Have descriptive variable/method names (long is okay!)
 2. Document any complex methods
 3. Make all the test cases pass
