@@ -1,7 +1,7 @@
 # Overview
 Characters are the basic unit of this game. Representing a bundle of stats, items, equipment, and more. Only the Brain of a character needs to be extended from a base class. Everything else is created through functions.
 
-Characters should go in a ____NPCs file. These files should be in the Scripts.Game.Defined.Characters namespace.
+Characters should go in a <AreaName>NPCs file. These files should be in the Scripts.Game.Defined.Characters namespace.
 
 # StandardEnemy()
 Probably the easiest way to create an enemy. Calling this automatically allows the NPC to drop items and give experience. Other helper methods can be found in CharacterUtil. Note that most these methods return character, allowing for method chaining. Bool isAdded can be used to give enemies a chance of having certain items by using Util.IsChance() as the parameter.
