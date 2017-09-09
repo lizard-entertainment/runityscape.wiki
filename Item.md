@@ -1,3 +1,4 @@
+# Overview
 Items are split into three categories:
 * Basic - Unusable items such as currency
 * Consumable - Items that can be used, such as health potions
