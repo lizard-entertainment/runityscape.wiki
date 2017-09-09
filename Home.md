@@ -7,7 +7,7 @@
 * [[Encounter|Encounter]]
 * [[Stage|Stage]]
 * [[Area|Area]]
-* [[IDTable|IDTable]]
+* [[IDTable|IDTable]] (Read me before adding gameplay content!)
 ## Story
 * [[Page|Page]]
 * [[Act|Act]]
