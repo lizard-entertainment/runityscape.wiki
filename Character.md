@@ -10,7 +10,7 @@ Probably the easiest way to create an enemy. Calling this automatically allows t
 The brain is the decision maker of the character. Player characters have a brain that creates buttons for the player to input commands. Creating NPCs with unique behavior will require you to extend the brain class.
 
 ## PriorityBrain
-This simple brain just goes down a list of possible actions until it hits an action that is performable.
+This simple brain just goes down a list of possible actions until it hits an action that is performable. BigKnight uses this Brain to cast Counter whenever it can, and Attack if it cannot.
 
 ## BasicBrain
 This brain can be used to make more advanced AIs. See the Replicant's brain implementation.
