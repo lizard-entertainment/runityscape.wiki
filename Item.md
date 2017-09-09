@@ -40,3 +40,6 @@ Don't be afraid to give equipment (especially early ones) negative stats to bala
 If you would like a piece of equipment to give the wearer a buff, you can override the CreateBuff() method, and return the buff you want to bestow upon the wearer.
 
 Note: Some buffs can be dispelled (meaning they'll disappear when you sleep), and some buffs will time out. If you want an armor that gives you health regeneration, you won't be able to just use the healing over time potion's limited duration effect, you'll have to extend Buff and make an entirely new healing over time buff.
+
+# How do I get my item in game?
+Enemies can drop it, or a shop can sell it. If you're particularly ambitious, you could code a PageGroup and have looting the item be associated with a one-time button.
