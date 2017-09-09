@@ -1,18 +1,18 @@
-# Gameplay (* indicates serialized content)
-[[Item|Item]]
-Spell
-Character
-Encounter
-Stage
-Area
+# Gameplay
+* [[Item|Item]]
+* [[Spell|Spell]]
+* [[Character|Character]]
+* [[Encounter|Encounter]]
+* [[Stage|Stage]]
+* [[Area|Area]]
 # Story
-Pages
-Acts
+* [[Page|Page]]
+* [[Act|Act]]
 Cutscenes
 # Pull request requirements
 1. Have descriptive variable/method names (long is okay!)
 2. Document any complex methods
 3. Make all the test cases pass
-4. Bonus: Have this bracket style  
+4. Bonus: Have this bracket style 
 
 ![](http://www.catchmyfame.com/images/indent2.gif)
