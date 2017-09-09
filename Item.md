@@ -14,7 +14,7 @@ Basic items are the simplest items to create. They should go into the Other.cs f
 
 To make one, just extend the BasicItem class and fill in the base() call.
 # Consumable
-Consumable items go into the Consumable.cs file. These do occupy inventory space by default. 
+Consumable items go into the Consumable.cs file.
 
 Extend the ConsumableItem class and fill in the base call. TargetType gives the potential for offensive consumable items. GetEffects() is the method that causes the consumable item to have an effect on the target. The most common effect is probably healing, which is a AddToModStat effect.
 
