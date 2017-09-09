@@ -15,4 +15,4 @@ Cutscenes
 3. Make all the test cases pass
 4. Bonus: Have this bracket style  
 
-![](http://www.catchmyfame.com/images/indent1.gif)
+![](http://www.catchmyfame.com/images/indent2.gif)
