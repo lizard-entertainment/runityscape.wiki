@@ -13,3 +13,6 @@ if IsReact() is overridden and returns true, React() will be called. Keep in min
 To check if a spell is targeting the character with the buff, do a == with the spell's caster's stats and the buff's afflicted Character's stats.
 
 To modify a spell, Spell.Result.Effects allows one to modify, or even completely clear the Spell. One can add a effect that causes the caster to get damaged as well from their attack, or find a particular SpellEffect (with type checking) and modify it (with a cast.)
+
+## How can I get my buff in game?
+An enemy could spawn with the buff on them initially. A spell could inflict it. A weapon could inflict it on its wearer.
