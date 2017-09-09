@@ -7,7 +7,7 @@ Characters should go in a ____NPCs file. These files should be in the Scripts.Ga
 Probably the easiest way to create an enemy. Calling this automatically allows the NPC to drop items and give experience. Other helper methods can be found in CharacterUtil. Note that most these methods return character, allowing for method chaining. Bool isAdded can be used to give enemies a chance of having certain items by using Util.IsChance() as the parameter.
 
 # Brain
-The brain is the decision maker of the character. Player characters have a brain that creates buttons for the player to input commands. NPCs will have to extend the brain class.
+The brain is the decision maker of the character. Player characters have a brain that creates buttons for the player to input commands. Creating NPCs with unique behavior will require you to extend the brain class.
 
 ## PriorityBrain
 This simple brain just goes down a list of possible actions until it hits an action that is performable.
