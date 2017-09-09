@@ -1,0 +1,11 @@
+# Gameplay
+1. Item
+2. Spell
+3. Character
+4. Encounter
+5. Stage
+6. Area
+# Story
+0. Pages
+1. Acts
+2. Cutscenes
