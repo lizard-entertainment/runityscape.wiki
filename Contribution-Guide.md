@@ -8,7 +8,7 @@
 # Story
 * [[Page|Page]]
 * [[Act|Act]]
-Cutscenes
+* [[Cutscenes|Cutscenes]]
 # Pull request requirements
 1. Have descriptive variable/method names (long is okay!)
 2. Document any complex methods
