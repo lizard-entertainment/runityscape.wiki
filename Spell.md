@@ -10,8 +10,11 @@ Denotes whether a SpellBook is for creating friendly-targeted or enemy-targeted 
 ## SpellType
 The category of a spell. Damage spells are OFFENSE types.
 
+## PriorityType
+Higher priority spells go first. If there is a priority tie, whoever goes first is determined by whoever has the highest agility. If agilities are the same, whoever goes first is determined at random.
+
 ## CreateDescriptionHelper()
 This is where you would put the description for the SpellBook.
 
-## GetHitEffects
+## GetHitEffects()
 If you don't override IsHit, you spell will always hit, so this is where you would put your various spell effects.
