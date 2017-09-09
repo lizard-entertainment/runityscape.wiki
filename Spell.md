@@ -23,4 +23,4 @@ If you don't override IsHit, you spell will always hit, so this is where you wou
 BuffAdder is a special SpellBook that is used to make SpellBooks whose sole purpose is to add a buff to a target, and nothing else. Extending it allows one to make a buff infliction spell with just the constructor and a base call.
 
 # How do I get my SpellBook in game?
-A party member can innately start with the SpellBook, in which case you would add it to the Character.SpellBooks class. If you want the SpellBook to be usable as an item, you can code a "Tome" ConsumableItem, add a LearnSpellEffect to SpellEffectList, and have the Tome's use effect be the LearnSpellEffect. Then you can add it as an enemy drop or a shop item.
+A character can innately start with the SpellBook, in which case you would add it to the Character.SpellBooks class. If you want the SpellBook to be usable as an item, you can code a "Tome" ConsumableItem, add a LearnSpellEffect to SpellEffectList, and have the Tome's use effect be the LearnSpellEffect. Then you can add it as an enemy drop or a shop item.
