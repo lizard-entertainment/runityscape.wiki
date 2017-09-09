@@ -26,6 +26,8 @@ Stats have two components, a mod and a max value. The max value controls the "tr
 # Equippable
 Equippable items go in the Equippable.cs file. You extend the EquippableItem class. Stats are added within the constructor block with Stats.Add(...).
 
+Don't be afraid to give equipment negative stats to balance out the positive stats! Sidegrades make a game more choice-oriented.
+
 If one would like a piece of equipment to give the wearer a buff, they can override the CreateBuff() method, and return the buff they want to bestow upon the wearer.
 
 Note: Some buffs can be dispelled (meaning they'll disappear when you sleep), and some buffs will time out
