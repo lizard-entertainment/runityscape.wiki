@@ -1,6 +1,7 @@
 # Gameplay
 * [[Item|Item]]
 * [[Spell|Spell]]
+* [[Buff|Buff]]
 * [[Character|Character]]
 * [[Encounter|Encounter]]
 * [[Stage|Stage]]
