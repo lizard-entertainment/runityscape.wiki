@@ -14,3 +14,6 @@ This simple brain just goes down a list of possible actions until it hits an act
 
 ## BasicBrain
 This brain can be used to make more advanced AIs. See the Replicant's brain implementation.
+
+# How do I get my character in game?
+Include them in an encounter, which needs to be included in a stage, which needs to be included in an area.
