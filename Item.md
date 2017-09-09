@@ -21,10 +21,12 @@ Extend the ConsumableItem class and fill in the base call. TargetType gives the 
 
 Another effect would be adding a buff to a character. Use the AddBuff effect for that.
 
-Currently there is no way for consumable items to be used on dead characters.  
+Currently there is no way for consumable items to be used on dead characters because of this line:  
 
-`public bool IsUsable(SpellParams caster, SpellParams target) {
-            return caster.Stats.State == Characters.State.ALIVE;
+`public bool IsUsable(SpellParams caster, SpellParams target) {  
+
+            return caster.Stats.State == Characters.State.ALIVE;  
+
 }`
 
 I would change this line, but then I would have to make sure there's a lazy way to create consumable items that can't target the dead. BasicConsumableItems in the future, possibly?
