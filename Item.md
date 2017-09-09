@@ -10,6 +10,17 @@ A buy price multiplier of 1.5 would make a potion of base price 30 cost 45 to pu
 You cannot sell an item that has a base price of 0 to a shopkeeper.
 
 # Basic
-Basic items are the simplest items to create. They should go into the Other.cs file. By default, these items lack the OCCUPIES_SPACE flag, and therefore, do not take up any inventory space. To make one, just extend the BasicItem class.
+Basic items are the simplest items to create. They should go into the Other.cs file. By default, these items lack the OCCUPIES_SPACE flag, and therefore, do not take up any inventory space. 
+
+To make one, just extend the BasicItem class and fill in the base() call.
 # Consumable
+Consumable items go into the Consumable.cs file. These do occupy inventory space by default. 
+
+Extend the ConsumableItem class and fill in the base call. TargetType gives the potential for offensive consumable items. GetEffects() is the method that causes the consumable item to have an effect on the target. The most common effect is probably healing, which is a AddToModStat effect.
+
+Another effect would be adding a buff to a character. Use the AddBuff effect for that.
+
+## Stats
+Stats have two components, a mod and a max value. The max value controls the "true" value of the statistic, much like how a character has a maximum health. The mod value controls the current value of the statistic, which may be lower than the max value.
+
 # Equippable
