@@ -1,1 +1,18 @@
-Welcome to the runityscape wiki!
+# Gameplay
+* [[Item|Item]]
+* [[Spell|Spell]]
+* [[Character|Character]]
+* [[Encounter|Encounter]]
+* [[Stage|Stage]]
+* [[Area|Area]]
+# Story
+* [[Page|Page]]
+* [[Act|Act]]
+* [[Cutscenes|Cutscenes]]
+# Pull request requirements
+1. Have descriptive variable/method names (long is okay!)
+2. Document any complex methods
+3. Make all the test cases pass
+4. Bonus: Have this bracket style 
+
+![](http://www.catchmyfame.com/images/indent2.gif)
