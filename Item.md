@@ -21,10 +21,13 @@ Extend the ConsumableItem class and fill in the base call. TargetType gives the 
 
 Another effect would be adding a buff to a character. Use the AddBuff effect for that.
 
-Currently there is no way for consumable items to be used on dead characters.
+Currently there is no way for consumable items to be used on dead characters.  
+
 `public bool IsUsable(SpellParams caster, SpellParams target) {
             return caster.Stats.State == Characters.State.ALIVE;
 }`
+
+I would change this line, but then I would have to make sure there's a lazy way to create consumable items that can't target the dead. BasicConsumableItems in the future, possibly?
 
 ## Stats
 Stats have two components, a mod and a max value. The max value controls the "true" value of the statistic, much like how a character has a maximum health. The mod value controls the current value of the statistic, which may be lower than the max value.
