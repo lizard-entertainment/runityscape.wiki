@@ -28,6 +28,6 @@ Equippable items go in the Equippable.cs file. You extend the EquippableItem cla
 
 Don't be afraid to give equipment negative stats to balance out the positive stats! Sidegrades make a game more choice-oriented.
 
-If one would like a piece of equipment to give the wearer a buff, they can override the CreateBuff() method, and return the buff they want to bestow upon the wearer.
+If you would like a piece of equipment to give the wearer a buff, you can override the CreateBuff() method, and return the buff you want to bestow upon the wearer.
 
-Note: Some buffs can be dispelled (meaning they'll disappear when you sleep), and some buffs will time out
+Note: Some buffs can be dispelled (meaning they'll disappear when you sleep), and some buffs will time out.
