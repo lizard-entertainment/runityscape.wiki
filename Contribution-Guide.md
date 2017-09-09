@@ -1,5 +1,5 @@
 # Gameplay (* indicates serialized content)
-0. Item
+0. [[Item|Item]]
 1. Spell
 2. Character
 3. Encounter
