@@ -1,11 +1,15 @@
-# Gameplay
-1. Item
-2. Spell
-3. Character
-4. Encounter
-5. Stage
-6. Area
+# Gameplay (* indicates serialized content)
+0. Item
+1. Spell
+2. Character
+3. Encounter
+4. Stage
+5. Area
 # Story
 0. Pages
 1. Acts
 2. Cutscenes
+# Pull request requirements
+0. Have descriptive variable/method names (long is okay!)
+1. Document any complex methods
+2. Make all the test cases pass
