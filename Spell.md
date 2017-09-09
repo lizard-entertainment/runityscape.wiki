@@ -18,3 +18,6 @@ This is where you would put the description for the SpellBook.
 
 ## GetHitEffects()
 If you don't override IsHit, you spell will always hit, so this is where you would put your various spell effects.
+
+# How do I get my SpellBook in game?
+A party member can innately start with the SpellBook, in which case you would add it to the Character.SpellBooks class. If you want the SpellBook to be usable as an item, you can code a "Tome" ConsumableItem, add a LearnSpellEffect to SpellEffectList, and have the Tome's use effect be the LearnSpellEffect. Then you can add it as an enemy drop or a shop item.
