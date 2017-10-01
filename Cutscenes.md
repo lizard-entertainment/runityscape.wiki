@@ -1,0 +1,1 @@
+Cutscenes are large swathes of Acts strung together using ActUtil.SetupScene. This can be used to create cutscenes. The easiest way to add plot to the game is via a StageScene, which is a stage whose sole function is to deliver story information. See AreaList for an example of a StageScene.
